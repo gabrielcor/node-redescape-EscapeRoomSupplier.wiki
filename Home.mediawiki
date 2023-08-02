@@ -24,7 +24,8 @@ To make an API request to the UPC, you must send JSON POST data to the controlle
 
 Example cURL command:
 
-<syntaxhighlight lang="bash">curl --request POST \
+```bash
+curl --request POST \
   --url http://_IP_ADDRESS_:80/ \
   --header 'content-type: application/json' \
   --data '{
@@ -32,7 +33,8 @@ Example cURL command:
     "command": {
         "name": "state"
     }
-}' </syntaxhighlight>
+}'
+```
 -----
 ===Actual state info===
 ====Actual state info====
