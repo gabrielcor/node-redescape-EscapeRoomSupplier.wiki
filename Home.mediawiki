@@ -102,9 +102,11 @@ Universal can be in progress, can be won or it can be armed (waiting for the pla
 |yes
 |}
 =====Command object=====
-<syntaxhighlight lang="json">"universal_set": {
+```json
+"universal_set": {
   "machine_state": "<UPC_MACHINE_STATE_ID_>"
-} </syntaxhighlight>
+}
+```
 *'''UPC_MACHINE_STATE''' - One of the machine states ID described as below:
 {|
 |
@@ -128,7 +130,8 @@ Universal can be in progress, can be won or it can be armed (waiting for the pla
 |Puzzle is learning new modes
 |}
 ====Sample request====
-<syntaxhighlight lang="json">{
+```json
+{
   "id": "_UPC_ID_",
   "command": {
     "name": "settings"
@@ -136,7 +139,8 @@ Universal can be in progress, can be won or it can be armed (waiting for the pla
   "universal_set": {
     "machine_state": "_UPC_MACHINE_STATE_ID_"
   }
-} </syntaxhighlight>
+}
+```
 ====Sample response====
 <syntaxhighlight lang="json">{
   "id": "14032987114600",
