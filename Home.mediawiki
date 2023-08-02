@@ -52,9 +52,12 @@ UPC stores info about the current game and the whole universal state. This data 
 |no                       
 |}
 ===Sample request===
-<code json> curl http://<UPC_IP_ADDRESS_HERE>/?command=state </code>
+```json
+curl http://<UPC_IP_ADDRESS_HERE>/?command=state
+```
 ===Sample response===
-<code json> {
+```json
+{
   "id": "14032987114600",
   "sv": "11",
   "hv": "1",
@@ -72,9 +75,9 @@ UPC stores info about the current game and the whole universal state. This data 
     "type": "info",
     "content": "OK!"
   }
+}
+```
 
-
-} </code>
 *'''id''' - Universal Puzzle Controller Serial Number
 *'''sv''' - Its Software Version
 *'''hv''' - Its Hardware Version
