@@ -145,7 +145,8 @@ Universal can be in progress, can be won or it can be armed (waiting for the pla
 }
 ```
 ====Sample response====
-<syntaxhighlight lang="json">{
+```json"
+{
   "id": "14032987114600",
   "sv": "11",
   "hv": "1",
@@ -163,7 +164,8 @@ Universal can be in progress, can be won or it can be armed (waiting for the pla
     "type": "info",
     "content": "MACHINE_STATE_CHNG"
   }
-} </syntaxhighlight>
+}
+```
 -----
 ===Remote state of inputs override===
 ====Description====
@@ -177,17 +179,20 @@ If players can't solve puzzle then the game master can manually override the sta
 |yes
 |}
 =====Command object=====
-<syntaxhighlight lang="json">"universal_set":{
+```json
+"universal_set":{
   "input_number":<INPUT NUMBER>,
   "input_state":<NEW INPUT STATE>
-} </syntaxhighlight>
+}
+```
 *'''universal_set'''.'''input_number''' - Index of input number.
 *'''universal_set'''.'''input_state''' - State can be one of below:
 **<code>0</code> - input is manually untriggered
 **<code>1</code> - input is manually triggered
 **<code>2</code> - input state is automatically read from its pin (manual mode off)
 ====Sample request====
-<syntaxhighlight lang="json">{
+```json
+{
   "id":"_UPC_ID_",
   "command":{
     "name":"settings"
@@ -196,9 +201,12 @@ If players can't solve puzzle then the game master can manually override the sta
     "input_number":_INPUT_NUMBER_,
     "input_state":_NEW_INPUT_STATE_
   }
-} </syntaxhighlight>
+}
+```
+
 ====Sample response====
-<syntaxhighlight lang="json">{
+```json
+{
   "id": "14032987114600",
   "sv": "11",
   "hv": "1",
@@ -216,5 +224,6 @@ If players can't solve puzzle then the game master can manually override the sta
     "type": "confirm",
     "content": "INPUTS_OVERRIDED"
   }
-} </syntaxhighlight>
+}
+```
 -----<references />
